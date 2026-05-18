@@ -1,0 +1,7 @@
+.notes-container::-webkit-scrollbar {
+  display: none;
+}
+
+.notes-container {
+  scrollbar-width: none;
+}
